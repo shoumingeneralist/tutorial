@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>本地站点订阅</title>
+  </head>
+  <body>
+    <outline text="Astro Learner | Blog" title="Astro Learner | Blog" type="rss"
+      xmlUrl="http://localhost:4321/rss.xml" htmlUrl="http://localhost:4321/"/>
+  </body>
+</opml>
